@@ -23,3 +23,15 @@
 - [2026-12-12 · AI 日报 12·12：OpenAI推出GPT-6.3 Astra，迭代间隔缩短至24天](https://hi.superai.sbs/daily/2026-12-12/) — OpenAI的Astra迭代间隔从75天压缩到24天，Google把竞品模型接入企业智能体平台；DeepSeek据报拟上市、Rogo融资4亿美元，AI治理与责任立法同步推进。
 - [2026-12-11 · AI 日报 12·11：Anthropic上调AI自我研发风险，推迟下一代前沿模型训练](https://hi.superai.sbs/daily/2026-12-11/) — Anthropic上调AI自我研发风险评级，推迟下一代前沿模型预训练至2027年1月；Claude Duet向150多国全面开放，DeepSeek传科创板IPO，英国法院裁定模型权重不构成侵权复制。
 - [2026-12-10 · AI 日报创刊：每天 1 分钟，看完 AI 圈值得知道的事](https://hi.superai.sbs/daily/2026-12-10/) — AI 日报今天创刊：每天挑出模型发布、价格变化和工具更新里值得知道的几条，1 分钟读完。文末附订阅方式。
+
+## 博客文章
+
+- [我为什么给自己建个人站，而不是只做产品站](https://hi.superai.sbs/blog/why-i-built-this-site/)
+- [superai.sbs 上线以来我改了什么：从没人用到第一次调用跑通](https://hi.superai.sbs/blog/superai-revamp-log/)
+- [5 分钟跑通第一次 API 调用：注册、领额度、拿 Key、发请求](https://hi.superai.sbs/blog/first-api-call-in-5-minutes/)
+
+## 我的项目
+
+- [superai.sbs](https://superai.sbs/) — API 中转站，GPT 低至 0.06 倍、Claude 低至 0.1 倍，¥5 起充
+- [Create](https://create.superai.sbs/) — AI 图片/视频生成平台
+- [个人站](https://hi.superai.sbs/) — 项目、文章与 AI 日报
