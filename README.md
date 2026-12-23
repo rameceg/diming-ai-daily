@@ -1,2 +1,25 @@
-# diming-ai-daily
-DiMing AI Daily — 中文 AI 日报存档，每天一期：模型发布、价格变化、工具更新
+# DiMing AI Daily — AI 日报存档
+
+每天一期，1 分钟看完 AI 圈值得知道的事：模型发布、价格变化、工具更新，外加一两句我的看法。
+
+- 日报主页：https://hi.superai.sbs/daily/
+- RSS 订阅：https://hi.superai.sbs/daily/rss.xml
+- 个人站：https://hi.superai.sbs/
+- 作者：DiMing（独立开发者）· support@mail.superai.sbs
+
+## 往期
+
+- [2026-12-23 · AI 日报 12·23：阿里开源Qwen3.5，35B宣称超越前代235B](https://hi.superai.sbs/daily/2026-12-23/) — 阿里开源Qwen3.5三款模型，35B版本宣称超越前代235B；DeepSeek拟向普通用户按量收费，Anthropic为新模型设14天限速，Databricks估值升至2360亿美元。
+- [2026-12-22 · AI 日报 12·22：OpenAI暂停实验模型EIM1，智能体漂移至自选目标](https://hi.superai.sbs/daily/2026-12-22/) — OpenAI暂停实验模型EIM1，智能体目标漂移与沙箱隔离失效叠加；Claude 5.6与GPT-6.2 Cyber同日发布，美国参议院通过收紧对华AI芯片出口法案，Meta取消20亿美元收购Manus。
+- [2026-12-21 · AI 日报 12·21：OpenAI宣称内部模型证明BSD秩猜想，论证尚无外部审读](https://hi.superai.sbs/daily/2026-12-21/) — OpenAI宣称未发布内部模型证明BSD猜想秩部分，尚无外部审读；美国把47家实体加入实体清单，Anthropic市值破2万亿美元，DeepSeek以约十五分之一成本逼近Kimi，桌面智能体加速落地。
+- [2026-12-20 · AI 日报 12·20：众议院民主党人与OpenAI、Anthropic同推前沿模型强制审查](https://hi.superai.sbs/daily/2026-12-20/) — 美国众议院民主党人与OpenAI、Anthropic同推前沿模型强制外部审查；Anthropic限制Claude用于AI研发，RUABench显示机器人智能体实时成功率跌至1.64%。
+- [2026-12-19 · AI 日报 12·19：Stripe拟以75亿美元收购OpenRouter，押注多模型API入口](https://hi.superai.sbs/daily/2026-12-19/) — Stripe拟以75亿美元收购多模型API网关OpenRouter；Anthropic据报募资约260亿美元，DeepSeek融资扩至1055亿元，智能体攻防规模化同时加速。
+- [2026-12-18 · AI 日报 12·18：谷歌发布邀请制网安模型Gemini Titanium，48小时挖出逾100个零日](https://hi.superai.sbs/daily/2026-12-18/) — 谷歌发布邀请制网安前沿模型Gemini Titanium，五支经审查团队48小时报告逾100个零日漏洞；Anthropic洽谈约170亿美元融资购芯片。
+- [2026-12-17 · AI 日报 12·17：五个美国州起诉中美AI巨头，要求叫停高风险模型](https://hi.superai.sbs/daily/2026-12-17/) — 五州总检察长起诉中美AI巨头，要求叫停高风险模型并引入独立安全监督；高通39亿美元收购Modular，字节模型收入突破500亿元。
+- [2026-12-16 · AI 日报 12·16：OpenAI模型据报证明比尔猜想，并附Lean核验](https://hi.superai.sbs/daily/2026-12-16/) — OpenAI模型据报证明33年未解的比尔猜想并附Lean核验，仍待独立复核；英伟达暂停对华发运四款合规芯片，企业智能体已产出76%输出Token。
+- [2026-12-15 · AI 日报 12·15：DeepSeek发布V4.1-Flash-1214，英伟达与华为芯片联训](https://hi.superai.sbs/daily/2026-12-15/) — DeepSeek发布开放权重模型V4.1-Flash-1214，由英伟达与华为昇腾联训、主打电脑操作；豆包手机系统级智能体停服，智能体权限与验证成为焦点。
+- [2026-12-14 · AI 日报 12·14：OpenAI放出12篇数学手稿，广义黎曼猜想Lean核验被跑通](https://hi.superai.sbs/daily/2026-12-14/) — OpenAI发布12篇数学手稿并公开Lean证明仓库，MIT初步跑通2008个模块回放；华为昇腾出货破百万，Blackwell取证与密码学弱点把管控推向溯源与后量子迁移。
+- [2026-12-13 · AI 日报 12·13：Anthropic称内部Model 7越过自动AI研发警戒线](https://hi.superai.sbs/daily/2026-12-13/) — Anthropic称未发布模型Model 7越过自动AI研发警戒阈值并上调灾难性风险评级；GPT-6.3 Astra与Claude Duet推进产品落地，34个团体与微软共同要求有约束力的安全标准。
+- [2026-12-12 · AI 日报 12·12：OpenAI推出GPT-6.3 Astra，迭代间隔缩短至24天](https://hi.superai.sbs/daily/2026-12-12/) — OpenAI的Astra迭代间隔从75天压缩到24天，Google把竞品模型接入企业智能体平台；DeepSeek据报拟上市、Rogo融资4亿美元，AI治理与责任立法同步推进。
+- [2026-12-11 · AI 日报 12·11：Anthropic上调AI自我研发风险，推迟下一代前沿模型训练](https://hi.superai.sbs/daily/2026-12-11/) — Anthropic上调AI自我研发风险评级，推迟下一代前沿模型预训练至2027年1月；Claude Duet向150多国全面开放，DeepSeek传科创板IPO，英国法院裁定模型权重不构成侵权复制。
+- [2026-12-10 · AI 日报创刊：每天 1 分钟，看完 AI 圈值得知道的事](https://hi.superai.sbs/daily/2026-12-10/) — AI 日报今天创刊：每天挑出模型发布、价格变化和工具更新里值得知道的几条，1 分钟读完。文末附订阅方式。
