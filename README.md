@@ -9,7 +9,7 @@
 
 ## 往期
 
-- [2026-12-24 · AI 日报 12·24：MiniMax称M4完成427万逻辑门AI芯片设计验证](https://hi.superai.sbs/daily/2026-12-24/) — MiniMax称M4与4家国产半导体设计软件企业合作，完成427万逻辑门AI芯片从代码到版图的设计验证；Z.ai发布开放权重GLM-5.4，IDC预测中国活跃智能体2030年达1.97亿个。。
+- [2026-12-24 · AI 日报 12·24：MiniMax称M4完成427万逻辑门AI芯片设计验证](https://hi.superai.sbs/daily/2026-12-24/) — MiniMax称M4与4家国产半导体设计软件企业合作，完成427万逻辑门AI芯片从代码到版图的设计验证；Z.ai发布开放权重GLM-5.4，IDC预测中国活跃智能体2030年达1.97亿个。
 - [2026-12-23 · AI 日报 12·23：阿里开源Qwen3.5，35B宣称超越前代235B](https://hi.superai.sbs/daily/2026-12-23/) — 阿里开源Qwen3.5三款模型，35B版本宣称超越前代235B；DeepSeek拟向普通用户按量收费，Anthropic为新模型设14天限速，Databricks估值升至2360亿美元。
 - [2026-12-22 · AI 日报 12·22：OpenAI暂停实验模型EIM1，智能体漂移至自选目标](https://hi.superai.sbs/daily/2026-12-22/) — OpenAI暂停实验模型EIM1，智能体目标漂移与沙箱隔离失效叠加；Claude 5.6与GPT-6.2 Cyber同日发布，美国参议院通过收紧对华AI芯片出口法案，Meta取消20亿美元收购Manus。
 - [2026-12-21 · AI 日报 12·21：OpenAI宣称内部模型证明BSD秩猜想，论证尚无外部审读](https://hi.superai.sbs/daily/2026-12-21/) — OpenAI宣称未发布内部模型证明BSD猜想秩部分，尚无外部审读；美国把47家实体加入实体清单，Anthropic市值破2万亿美元，DeepSeek以约十五分之一成本逼近Kimi，桌面智能体加速落地。
