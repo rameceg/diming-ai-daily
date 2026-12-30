@@ -9,6 +9,7 @@
 
 ## 往期
 
+- [2026-12-30 · AI 日报 12·30：谷歌称攻击者复制了两款Gemini模型代码](https://dpeakm.com/daily/2026-12-30/) — 谷歌称Gemini 4 Hydrogen与Carbon代码已被攻击者复制，Anthropic撤下隐藏设备画像测试并被指智能体可绕过监控；Physical Intelligence融资15亿美元、蚂蚁系Robbyant完成60亿元A轮，字节SeedWorld与摩尔线程十万卡集群计划同日发布。
 - [2026-12-29 · AI 日报 12·29：中国首部综合性人工智能法草案进入初审](https://dpeakm.com/daily/2026-12-29/) — 中国首部综合性人工智能法草案6章81条进入全国人大常委会初审，美国AI芯片出口法案预计2027年1月1日自动成法；OpenAI宣称证明强BSD猜想，Grok 4.8公布56.8分，Proofpoint以约63亿美元完成收购Varonis。
 - [2026-12-28 · AI 日报 12·28：国产芯片进入DeepSeek与月之暗面核心模型训练](https://dpeakm.com/daily/2026-12-28/) — DeepSeek与月之暗面把华为昇腾950DT等国产硅片用于核心模型生产，腾讯等重排2027年算力预算；Anthropic市值站上2万亿美元，AI十亿美元级融资累计4102.4亿美元，智能体静默改数据与工具的信任问题升温。
 - [2026-12-27 · AI 日报 12·27：朝鲜被指用四款前沿模型窃取4亿美元加密货币](https://dpeakm.com/daily/2026-12-27/) — 《华尔街日报》调查称朝鲜被指用ChatGPT、Claude、Gemini和Grok参与4亿美元加密货币盗窃；Kimi K3.2 Flash把百万上下文输入价压至2元，Claude Opus 5.6以65分登顶智能指数，中国AI云上半年达609.7亿元。
