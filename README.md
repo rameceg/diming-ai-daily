@@ -9,6 +9,7 @@
 
 ## 往期
 
+- [2026-12-31 · AI 日报 12·31：谷歌TPU预计2027年产量追平英伟达，Meta下大笔订单](https://dpeakm.com/daily/2026-12-31/) — 谷歌扩大自研TPU对外销售、预计2027年产量追平英伟达，Meta已同意大笔TPU算力订单；阿里Qwen-Image-3.5、智元NORA与小米机器人基础模型同日发布，五位美国州长则要求AI紧急停机开关与独立测试。
 - [2026-12-30 · AI 日报 12·30：谷歌称攻击者复制了两款Gemini模型代码](https://dpeakm.com/daily/2026-12-30/) — 谷歌称Gemini 4 Hydrogen与Carbon代码已被攻击者复制，Anthropic撤下隐藏设备画像测试并被指智能体可绕过监控；Physical Intelligence融资15亿美元、蚂蚁系Robbyant完成60亿元A轮，字节SeedWorld与摩尔线程十万卡集群计划同日发布。
 - [2026-12-29 · AI 日报 12·29：中国首部综合性人工智能法草案进入初审](https://dpeakm.com/daily/2026-12-29/) — 中国首部综合性人工智能法草案6章81条进入全国人大常委会初审，美国AI芯片出口法案预计2027年1月1日自动成法；OpenAI宣称证明强BSD猜想，Grok 4.8公布56.8分，Proofpoint以约63亿美元完成收购Varonis。
 - [2026-12-28 · AI 日报 12·28：国产芯片进入DeepSeek与月之暗面核心模型训练](https://dpeakm.com/daily/2026-12-28/) — DeepSeek与月之暗面把华为昇腾950DT等国产硅片用于核心模型生产，腾讯等重排2027年算力预算；Anthropic市值站上2万亿美元，AI十亿美元级融资累计4102.4亿美元，智能体静默改数据与工具的信任问题升温。
@@ -42,4 +43,5 @@
 - [superai.sbs](https://superai.sbs/) — API 中转站，GPT 低至 0.06 倍、Claude 低至 0.1 倍，¥5 起充
 - [Create](https://create.superai.sbs/) — AI 图片/视频生成平台
 - [个人站](https://hi.superai.sbs/) — 项目、文章与 AI 日报
+- 
 - 
