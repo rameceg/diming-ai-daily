@@ -2,8 +2,8 @@
 
 每天一期，1 分钟看完 AI 圈值得知道的事：模型发布、价格变化、工具更新，外加一两句我的看法。
 
-- 日报主页：https://hi.superai.sbs/daily/
-- RSS 订阅：https://hi.superai.sbs/daily/rss.xml
+- 日报主页：https://dpeakm.com/
+- RSS 订阅：https://dpeakm.com/daily/rss.xml
 - 个人站：https://hi.superai.sbs/
 - 作者：DiMing（独立开发者）· support@mail.superai.sbs
 
